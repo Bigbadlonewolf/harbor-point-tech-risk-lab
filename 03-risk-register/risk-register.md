@@ -2,17 +2,17 @@
 
 > Fictional bank. Lab simulation. All facts and scores are invented.
 
-**Owner:** Lanre Oluokun, Technology Risk Officer (lab role) | **Status:** Draft, not approved | **Version:** 0.2 | **Date:** 2026-12-22
+**Owner:** Lanre Oluokun, Technology Risk Officer (lab role) | **Status:** Draft, not approved | **Version:** 0.3 | **Date:** 2026-12-22
 
 ## Summary
 
-Harbor Point has 19 technology risks. Today, 1 is critical and 16 are high. If every fix lands, none stay critical or high.
+Harbor Point has 20 technology risks. Today, 1 is critical and 17 are high. If every fix lands, none stay critical or high.
 
 | Level | Before controls | Today | After the fixes |
 |---|---|---|---|
-| Critical | 5 | 1 | 0 |
-| High | 13 | 16 | 0 |
-| Medium | 1 | 2 | 13 |
+| Critical | 6 | 1 | 0 |
+| High | 13 | 17 | 0 |
+| Medium | 1 | 2 | 14 |
 | Low | 0 | 0 | 6 |
 
 ## How to read the scores
@@ -29,6 +29,7 @@ Likelihood (1-5) x Impact (1-5). The scales are in the Risk Appetite Statement.
 |---|---|---|---|---|---|---|---|
 | R08 | A critical patch is missed, and an attacker uses the hole | 20 | **16** Critical | 8 Medium | Mitigate | Head of IT | 2027-02-26 |
 | R01 | One employee creates and approves the same wire, and steals money | 20 | **15** High | 5 Medium | Mitigate | Head of Operations | 2027-01-29 |
+| R20 | An unapproved or untested change breaks or opens a key system | 20 | **15** High | 5 Medium | Mitigate | Head of IT | 2027-02-26 |
 | R04 | An attacker steals customer data, and the bank faces lawsuits and lost trust | 20 | **15** High | 8 Medium | Mitigate | CISO | 2027-03-31 |
 | R05 | Ransomware locks bank systems, and branches cannot work | 20 | **15** High | 8 Medium | Mitigate and transfer | CISO | 2027-03-31 |
 | R07 | Staff are tricked by a phishing email, and an attacker gets in | 20 | **15** High | 8 Medium | Mitigate | CISO | 2027-03-31 |
@@ -53,6 +54,7 @@ Likelihood (1-5) x Impact (1-5). The scales are in the Risk Appetite Statement.
 |---|---|---|---|---|---|
 | R08 | Patches go out monthly. Critical ones often pass 7 days | Patch every 2 weeks. Report late fixes weekly | VM-05, VM-06 | 500.5 | PR.PS |
 | R01 | The wire system does not block it. Test 02 found 3 wires created and approved by the same person | Turn on the system block. Remove double rights. Start the daily call-over | AC-01, AC-18 | 500.7 | PR.AA |
+| R20 | No change policy. Developers can release their own work. Test 03 found 5 of 8 changes broke a rule | Approve the change policy. Remove release rights from developers. Release tool blocks changes with no approval | CH-02 to CH-07 | 500.3, 500.7 | PR.PS |
 | R04 | Some customer data is not encrypted when stored | Encrypt it. Cut access to what each job needs | AC-02 | 500.7, 500.15 | PR.DS |
 | R05 | Security tools are in place. Restoring from backup is untested | Fix patching and backups. Buy cyber insurance | IR-04, IR-05, VM-05 | 500.16 | PR.IR |
 | R07 | Yearly training only. MFA is not on every system | MFA everywhere. Test staff every quarter | AC-04 | 500.12, 500.14 | PR.AT |
@@ -74,6 +76,7 @@ Likelihood (1-5) x Impact (1-5). The scales are in the Risk Appetite Statement.
 ## What stands out
 
 - **R01 breaks a zero-tolerance rule.** No one can accept it. It must be fixed.
+- **R20 scores the same as R01.** Both let one person act alone: one sends a wire, the other changes the system that sends it. Likelihood is 3, not 4, because it scores how often a bad change causes serious harm, not how often staff break the rule.
 - **R05 depends on R06.** If backups fail, ransomware gets much worse. Fix backups first.
 - **R08 is the only critical risk.** Until it is fixed, only the board can accept it, for 90 days at most.
 - **R09 is the only risk we avoid.** The bank does not certify what is not true.

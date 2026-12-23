@@ -7,9 +7,10 @@ Harbor Point is a New York bank with 6 branches, about 180 staff and $1.5B in as
 ## Findings so far
 
 - **The bank cannot certify NYDFS compliance for 2026.** It must file an Acknowledgment of Noncompliance by April 15, 2027.
-- **19 technology risks:** 1 critical, 16 high, 2 medium. Each has an owner, a decision and a due date.
+- **20 technology risks:** 1 critical, 17 high, 2 medium. Each has an owner, a decision and a due date.
 - **Leavers keep access.** 3 of 8 still had access to core banking after their last day. One account was used after the person left. [Test 01](05-control-tests/test-01-leaver-access.md)
 - **One person can send a wire alone.** A supervisor created and approved 3 wires, all just under the $5,000 confirmation limit. [Test 02](05-control-tests/test-02-wire-two-person-rule.md)
+- **System changes go live without checks.** 5 of 8 broke a rule. One developer changed the wire system with no approval. [Test 03](05-control-tests/test-03-system-changes.md)
 - **The core banking vendor is too slow to recover.** The bank needs 4 hours. The vendor promises 8, and its last test took 11. The risk acceptance is on hold until the vendor passes a new test. [RA-02](04-risk-decisions/ra-02-core-processor-recovery.md)
 
 ## Follow one risk
@@ -27,16 +28,15 @@ One employee can create and approve the same wire.
 | Folder | What is in it |
 |---|---|
 | [01-profile-and-appetite](01-profile-and-appetite) | Bank profile, risk appetite, business impact analysis |
-| [02-policies](02-policies) | Access control, daily access audit, vendor risk, vulnerability management, incident response, wire fraud monitoring |
-| [03-risk-register](03-risk-register) | 19 risks, as a page and as a CSV |
+| [02-policies](02-policies) | Access control, daily access audit, vendor risk, vulnerability management, incident response, wire fraud monitoring, change management |
+| [03-risk-register](03-risk-register) | 20 risks, as a page and as a CSV |
 | [04-risk-decisions](04-risk-decisions) | Two risk acceptance memos and a vendor review |
-| [05-control-tests](05-control-tests) | Two control tests with their data |
+| [05-control-tests](05-control-tests) | Three control tests with their data |
 | [FRAMEWORK.md](FRAMEWORK.md) | Frameworks, method and scoring |
 
 ## Not done yet
 
 - Gap assessment against NYDFS 500, with a fix plan
 - Business continuity and disaster recovery plan
-- Change management control test
 - Dollar estimates for the top 3 risks
 - Internal audit and one-page board report
