@@ -2,7 +2,7 @@
 
 > Fictional bank. Lab simulation.
 
-**Owner:** CISO (fictional) | **Author:** Lanre Oluokun, Technology Risk Officer (lab role) | **Approver:** Board of Directors, every year | **Status:** Draft, not approved | **Version:** 0.1 | **Date:** 2026-12-21
+**Owner:** CISO (fictional) | **Author:** Lanre Oluokun, Technology Risk Officer (lab role) | **Approver:** Board of Directors, every year | **Status:** Draft, not approved | **Version:** 0.2 | **Date:** 2026-12-22
 
 ## Purpose
 
@@ -61,7 +61,9 @@ Call-over finds a problem after it happens. It does not stop it.
 ## Data loss prevention (AC-17)
 
 - It covers every bank computer, in the office and at home.
-- It looks for account numbers, Social Security numbers and customer lists.
+- It looks for account numbers, Social Security numbers, credit reports and customer lists. A name or address counts only when it appears with one of these.
+- It records only the blocked item. A trained security person can open it after Compliance approves. It is deleted after 90 days, or when an open investigation ends.
+- The [privacy assessment](../06-privacy/dlp-privacy-assessment.md) explains these limits.
 - It runs in watch-only mode for 30 days. Then it blocks.
 - Staff are told in writing that the bank monitors their computers.
 - Staff get one approved AI tool, so they do not need the public ones.

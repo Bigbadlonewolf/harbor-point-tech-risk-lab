@@ -32,6 +32,7 @@ One employee can create and approve the same wire.
 | [03-risk-register](03-risk-register) | 20 risks, as a page and as a CSV |
 | [04-risk-decisions](04-risk-decisions) | Two risk acceptance memos and a vendor review |
 | [05-control-tests](05-control-tests) | Three control tests with their data |
+| [06-privacy](06-privacy) | Privacy assessment of the software that monitors staff computers |
 | [FRAMEWORK.md](FRAMEWORK.md) | Frameworks, method and scoring |
 
 ## Not done yet
