@@ -2,7 +2,7 @@
 
 > Fictional bank. Lab simulation. All figures are invented.
 
-**Owner:** Lanre Oluokun, Technology Risk Officer (lab role) | **Approver:** Board of Directors (fictional) | **Status:** Draft, not approved | **Version:** 0.1 | **Date:** 2026-12-21
+**Owner:** Lanre Oluokun, Technology Risk Officer (lab role) | **Approver:** Board of Directors (fictional) | **Status:** Draft, not approved | **Version:** 0.2 | **Date:** 2026-12-22
 
 ## Summary
 
@@ -18,6 +18,13 @@ No one can accept these gaps. Not the CEO. Not the board.
 | 2 | A known breach of law or regulation left without a fix plan | Fines, enforcement orders, loss of the charter | Known breaches with no owner, plan or date: 0 |
 | 3 | Customer data exposed through a known gap past its fix date | Lost trust, lawsuits, a report to the regulator | Overdue gaps on customer data systems: 0 |
 | 4 | Admin access without MFA | One stolen password can open the core system | Admin accounts without MFA: 0 |
+
+**Why no one person can control a wire:**
+
+- A disgruntled employee could use their access to commit fraud and damage the bank's name.
+- A careless employee could have their login stolen, and a thief could commit fraud with it.
+
+With two people, neither can send a wire alone. A dishonest employee needs an accomplice. A thief needs a second login.
 
 **When one is found:**
 
