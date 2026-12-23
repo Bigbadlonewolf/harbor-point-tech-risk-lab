@@ -1,0 +1,9 @@
+wire,date,amount,created_by,approved_by,customer_confirmed_by
+1,2026-12-14,3200,W-01,W-03,Not needed
+2,2026-12-14,12000,W-02,W-03,Phone number on file
+3,2026-12-15,4900,W-04,W-04,Not needed
+4,2026-12-15,8500,W-01,W-03,Email only
+5,2026-12-16,15000,W-04,W-03,Phone number on file
+6,2026-12-17,5000,W-02,W-04,Not needed
+7,2026-12-17,27000,W-01,W-03,Photo ID in branch
+8,2026-12-18,9750,W-02,W-03,Phone number from the wire request

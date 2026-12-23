@@ -1,0 +1,42 @@
+# Harbor Point Community Bank: Technology Risk Lab
+
+> Fictional bank. Lab simulation. All data is made up, and the problems in the test data were planted. One person, Lanre Oluokun, played every role. No document has been approved or signed.
+
+Harbor Point is a New York bank with 6 branches, about 180 staff and $1.5B in assets. Its 2026 NYDFS exam found weak access controls and an out-of-date risk assessment. This repo sets the bank's rules, ranks its risks and tests its controls.
+
+## Findings so far
+
+- **The bank cannot certify NYDFS compliance for 2026.** It must file an Acknowledgment of Noncompliance by April 15, 2027.
+- **19 technology risks:** 1 critical, 16 high, 2 medium. Each has an owner, a decision and a due date.
+- **Leavers keep access.** 3 of 8 still had access to core banking after their last day. One account was used after the person left. [Test 01](05-control-tests/test-01-leaver-access.md)
+- **One person can send a wire alone.** A supervisor created and approved 3 wires, all just under the $5,000 confirmation limit. [Test 02](05-control-tests/test-02-wire-two-person-rule.md)
+- **The core banking vendor is too slow to recover.** The bank needs 4 hours. The vendor promises 8, and its last test took 11. The risk acceptance is on hold until the vendor passes a new test. [RA-02](04-risk-decisions/ra-02-core-processor-recovery.md)
+
+## Follow one risk
+
+One employee can create and approve the same wire.
+
+1. [Risk appetite](01-profile-and-appetite/risk-appetite.md): zero tolerance.
+2. [Access control policy](02-policies/access-control-policy.md): rule AC-01 requires two people.
+3. [Risk register](03-risk-register/risk-register.md): R01, score 15, high.
+4. [Test 02](05-control-tests/test-02-wire-two-person-rule.md): the control failed.
+5. Fix: a system block, due January 29, 2027.
+
+## Contents
+
+| Folder | What is in it |
+|---|---|
+| [01-profile-and-appetite](01-profile-and-appetite) | Bank profile, risk appetite, business impact analysis |
+| [02-policies](02-policies) | Access control, daily access audit, vendor risk, vulnerability management, incident response, wire fraud monitoring |
+| [03-risk-register](03-risk-register) | 19 risks, as a page and as a CSV |
+| [04-risk-decisions](04-risk-decisions) | Two risk acceptance memos and a vendor review |
+| [05-control-tests](05-control-tests) | Two control tests with their data |
+| [FRAMEWORK.md](FRAMEWORK.md) | Frameworks, method and scoring |
+
+## Not done yet
+
+- Gap assessment against NYDFS 500, with a fix plan
+- Business continuity and disaster recovery plan
+- Change management control test
+- Dollar estimates for the top 3 risks
+- Internal audit and one-page board report

@@ -1,0 +1,5 @@
+user_id,job,can_create,can_approve
+W-01,Wire clerk,Yes,No
+W-02,Wire clerk,Yes,No
+W-03,Wire supervisor,No,Yes
+W-04,Wire supervisor,Yes,Yes
