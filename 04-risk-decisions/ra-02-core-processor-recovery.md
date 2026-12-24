@@ -36,10 +36,12 @@ The vendor does agree to our other terms: 24 hours for incidents, 1 hour for out
 
 1. Branches switch to manual mode after 1 hour.
 2. Staff use an encrypted list of balances, saved every night. Only branch managers can open it.
-3. Cash withdrawals are limited to $500 per customer per day.
+3. Cash withdrawals are limited to $500 per customer per day, only at the branch where the account was opened.
 4. Every transaction goes on a numbered paper form, signed by two staff.
 5. **No wires.** The bank cannot check balances.
-6. When the system is back, one person enters the forms and another checks them.
+6. When the system is back, one person enters the forms and another checks them. Withdrawals go first.
+
+The [recovery plan](../09-recovery-plan/recovery-plan.md) has the full rules.
 
 **Live by:** February 26, 2027, after a practice run in every branch. **The acceptance starts only when the practice run passes.**
 

@@ -28,7 +28,7 @@ Likelihood (1-5) x Impact (1-5). The scales are in the Risk Appetite Statement.
 | ID | Risk | Before | Today | Target | Decision | Owner | Due |
 |---|---|---|---|---|---|---|---|
 | R08 | A critical patch is missed, and an attacker uses the hole | 20 | **16** Critical | 8 Medium | Mitigate | Head of IT | 2027-02-26 |
-| R01 | One employee creates and approves the same wire, and steals money | 20 | **15** High | 5 Medium | Mitigate | Head of Operations | 2027-01-29 |
+| R01 | One employee creates and approves the same wire, and steals money | 20 | **15** High | 5 Medium | Mitigate | Chief Operating Officer (COO) | 2027-01-29 |
 | R20 | An unapproved or untested change breaks or opens a key system | 20 | **15** High | 5 Medium | Mitigate | Head of IT | 2027-02-26 |
 | R04 | An attacker steals customer data, and the bank faces lawsuits and lost trust | 20 | **15** High | 8 Medium | Mitigate | CISO | 2027-03-31 |
 | R05 | Ransomware locks bank systems, and branches cannot work | 20 | **15** High | 8 Medium | Mitigate and transfer | CISO | 2027-03-31 |
@@ -37,13 +37,13 @@ Likelihood (1-5) x Impact (1-5). The scales are in the Risk Appetite Statement.
 | R03 | The core processor goes down or is hacked, and customers cannot reach their money | 15 | **12** High | 8 Medium | Mitigate. Acceptance on hold | CISO | 2027-06-20 |
 | R10 | Someone who left still has access, and misuses it | 15 | **12** High | 6 Medium | Mitigate | Head of IT | 2027-02-26 |
 | R11 | Staff keep old access when they change jobs, and hold too much | 15 | **12** High | 6 Medium | Mitigate | Head of IT | 2027-03-31 |
-| R15 | A customer's email is hacked, and the bank sends a wire on a fake request | 15 | **12** High | 6 Medium | Mitigate | Head of Operations | 2027-01-29 |
-| R02 | The AI misses a fraud, or the reviewer approves without looking, and a bad wire leaves | 12 | **12** High | 6 Medium | Mitigate | Head of Operations | 2027-06-30 |
+| R15 | A customer's email is hacked, and the bank sends a wire on a fake request | 15 | **12** High | 6 Medium | Mitigate | COO | 2027-01-29 |
+| R02 | The AI misses a fraud, or the reviewer approves without looking, and a bad wire leaves | 12 | **12** High | 6 Medium | Mitigate | COO | 2027-06-30 |
 | R09 | The bank certifies compliance when it was not compliant, and is fined | 12 | **12** High | 4 Low | Avoid | CEO | 2027-04-15 |
 | R12 | The risk assessment is out of date, and money goes to the wrong fixes | 12 | **12** High | 3 Low | Mitigate | Technology Risk Officer | 2027-02-26 |
 | R13 | A critical vendor hides or delays news of an incident, and the bank reacts late | 12 | **12** High | 6 Medium | Mitigate | CISO | 2027-04-30 |
-| R19 | A thief takes over a customer's app and sends a wire | 12 | **12** High | 4 Low | Mitigate | Head of Operations | 2027-06-30 |
-| R14 | A disaster closes the main office, and the bank cannot recover in time | 10 | **10** High | 6 Medium | Mitigate | Head of Operations | 2027-05-31 |
+| R19 | A thief takes over a customer's app and sends a wire | 12 | **12** High | 4 Low | Mitigate | COO | 2027-06-30 |
+| R14 | A disaster closes the main office, and the bank cannot recover in time | 10 | **10** High | 6 Medium | Mitigate | COO | 2027-05-31 |
 | R18 | Staff paste customer data into public AI tools, and it leaks | 10 | **10** High | 4 Low | Mitigate | CISO | 2027-04-30 |
 | R17 | An old loan system cannot use MFA for ordinary staff, and a stolen password gets in | 12 | **9** Medium | 3 Low | Accept for 12 months | Head of Lending | 2027-12-20 |
 | R16 | Only one IT person knows a key system, and leaves | 6 | **6** Medium | 4 Low | Mitigate | Head of IT | 2027-06-30 |

@@ -2,7 +2,7 @@
 
 > Fictional bank. Lab simulation. The facts about the bank are made up.
 
-**Author:** Lanre Oluokun, Technology Risk Officer (lab role) | **Period:** calendar year 2026 | **Status:** Draft, not approved | **Version:** 0.1 | **Date:** 2026-12-23
+**Author:** Lanre Oluokun, Technology Risk Officer (lab role) | **Period:** calendar year 2026 | **Status:** Draft, not approved | **Version:** 0.2 | **Date:** 2026-12-24
 
 ## The answer
 
@@ -32,7 +32,7 @@
 | 500.13 Assets and old data | Partly met | There is a list of systems, but no owners on it. Old customer data is never deleted |
 | 500.14 Monitoring and training | Partly met | All staff were trained, but nobody noticed a former employee's account being used |
 | 500.15 Encryption | Partly met | Data is encrypted when sent, but some stored customer data is not |
-| 500.16 Incidents and recovery | **Not met** | The incident plan is not approved. There is no disaster recovery plan, and no restore test in the last year |
+| 500.16 Incidents and recovery | **Not met** | The incident plan and the [recovery plan](../09-recovery-plan/recovery-plan.md) are drafts. Neither is approved or tested, and there was no restore test in the last year |
 | 500.17 Telling NYDFS | Met | Last April's filing was on time, and no incident has been confirmed as reportable. One is open: Legal must decide on the November 16 login |
 
 ## Fix plan
@@ -40,7 +40,7 @@
 | # | Fix | Closes | Owner | By |
 |---|---|---|---|---|
 | 1 | Decide if the November 16 login must be reported. If yes, report within 72 hours of deciding | 500.17 | Head of Legal | 2026-12-31 |
-| 2 | Block one person from creating and approving a wire | 500.7 | Head of Operations | 2027-01-29 |
+| 2 | Block one person from creating and approving a wire | 500.7 | Chief Operating Officer (COO) | 2027-01-29 |
 | 3 | Put MFA in front of the loan system, and get the CISO's written approval | 500.12 | Head of Lending | 2027-01-29 |
 | 4 | Board approves the policies, the incident plan and the risk assessment | 500.2, 500.3, 500.8, 500.9, 500.11, 500.16 | CISO | 2027-02-26 |
 | 5 | CISO gives the board a written report | 500.4 | CISO | 2027-02-26 |
@@ -52,7 +52,7 @@
 | 11 | Name an owner for every system. Delete customer data that is past its keep date | 500.13 | Head of IT | 2027-03-31 |
 | 12 | Hire a tester for a penetration test | 500.5 | CISO | 2027-03-31 |
 | 13 | Put 24-hour incident notice in every critical vendor contract | 500.11 | CISO | 2027-04-30 |
-| 14 | Write, approve and test the disaster recovery plan | 500.16 | Head of Operations | 2027-05-31 |
+| 14 | Approve and test the recovery plan | 500.16 | COO | 2027-05-31 |
 
 Fixes 13 and 14 finish after the April filing. The filing must say so.
 

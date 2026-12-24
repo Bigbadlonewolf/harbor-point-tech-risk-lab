@@ -40,7 +40,7 @@ Management is fixing these and does not need a decision today. There are 20 tech
 
 - **Late critical patches (critical, 16 of 25).** Attackers use known holes to get in. Patching moves to every 2 weeks by February 26, 2027.
 - **Unapproved system changes (high, 15 of 25).** Developers lose the right to release their own work by February 26, 2027.
-- **No disaster recovery plan.** Due May 31, 2027, which is after the April filing. The filing will say so.
+- **The disaster recovery plan is a draft and has never been tested.** Testing is due May 31, 2027, which is after the April filing. The filing will say so.
 
 ## What we do not know yet
 

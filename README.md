@@ -37,10 +37,10 @@ One employee can create and approve the same wire.
 | [06-privacy](06-privacy) | Privacy assessment of the software that monitors staff computers |
 | [07-gap-assessment](07-gap-assessment) | NYDFS 500, section by section, with a fix plan |
 | [08-board-report](08-board-report) | One-page report to the board, with three decisions |
+| [09-recovery-plan](09-recovery-plan) | What the bank does if the core system fails or the main office closes |
 | [FRAMEWORK.md](FRAMEWORK.md) | Frameworks, method and scoring |
 
 ## Not done yet
 
-- Business continuity and disaster recovery plan
 - Dollar estimates for the top 3 risks
 - Internal audit

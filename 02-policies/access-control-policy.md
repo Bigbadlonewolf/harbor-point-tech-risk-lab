@@ -45,7 +45,7 @@ Call-over means checking each transaction in the system against its source docum
 - **Register:** each person signs to take a group and signs again to return it.
 - **Who:** someone who did not initiate, verify or review that transaction.
 - **Check:** amount, account, payee, date, signatures and, for wires over $5,000, proof the customer confirmed.
-- **If something does not match:** tell the branch manager at once. For a wire, tell the Head of Operations at once so the bank can ask for the money back.
+- **If something does not match:** tell the branch manager at once. For a wire, tell the Chief Operating Officer (COO) at once so the bank can ask for the money back.
 - **Re-check:** a supervisor picks a random sample of finished call-overs and checks them again.
 - **Record:** the checker signs and dates the list. The bank keeps it for 5 years.
 

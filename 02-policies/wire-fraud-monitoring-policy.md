@@ -2,7 +2,7 @@
 
 > Fictional bank. Lab simulation.
 
-**Owner:** Head of Operations (fictional) | **Author:** Lanre Oluokun, Technology Risk Officer (lab role) | **Approver:** Board of Directors, every year | **Status:** Draft, not approved | **Version:** 0.1 | **Date:** 2026-12-21
+**Owner:** Chief Operating Officer (COO) (fictional) | **Author:** Lanre Oluokun, Technology Risk Officer (lab role) | **Approver:** Board of Directors, every year | **Status:** Draft, not approved | **Version:** 0.1 | **Date:** 2026-12-21
 
 **Sits under:** Access Control Policy, rule AC-15
 
@@ -74,7 +74,7 @@ The limit counts all app wires in any 24 hours, not each wire.
 | WF-04 | The reviewer is not the initiator or the verifier of that wire. | 500.7(a)(1) | AC-5 |
 | WF-05 | The reviewer writes down the reason for every decision. | 500.6 | AU-6 |
 | WF-06 | If the AI is down, a human reviews every wire before it goes. | 500.3 | SI-17 |
-| WF-07 | Only the Head of Operations and the CISO together can change the time lock or the hold score. | 500.7(a)(1) | AC-5, CM-3 |
+| WF-07 | Only the COO and the CISO together can change the time lock or the hold score. | 500.7(a)(1) | AC-5, CM-3 |
 | WF-08 | App wires follow the table above. | 500.12, 500.14(a)(1) | IA-2, SI-4 |
 
 ## What sets off the alarm
@@ -83,7 +83,7 @@ The limit counts all app wires in any 24 hours, not each wire.
 |---|---|
 | Staff try to release a wire outside hours | On-call head of operations, at once |
 | 5 or more high scores within 30 minutes | On-call head of operations, at once |
-| The AI system stops working | IT and the Head of Operations, at once |
+| The AI system stops working | IT and the COO, at once |
 
 The head of operations then follows the Incident Response Policy and can stop all wires.
 

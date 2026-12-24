@@ -27,16 +27,16 @@ This policy sets who leads an incident, who can stop wires, who speaks for the b
 
 ## Emergency power: stopping wires
 
-**The Head of Operations or the Regional Head of Operations can stop all wires at any hour. They do not need to ask anyone.**
+**The Chief Operating Officer (COO) or the Regional Head of Operations can stop all wires at any hour. They do not need to ask anyone.**
 
 | Step | Who | When |
 |---|---|---|
-| Stop the wire system and hold all wires not yet sent | Head of Operations or Regional Head of Operations | At once |
+| Stop the wire system and hold all wires not yet sent | COO or Regional Head of Operations | At once |
 | Ask the receiving banks to return wires already sent | Wire team | At once |
 | Turn off the user accounts involved | IT | At once |
 | Tell the CISO | Whoever stopped the wires | Within 1 hour |
 | Keep all logs | IT | Before any system is changed |
-| Turn wires back on | Head of Operations **and** the CISO, together | When the cause is found and fixed |
+| Turn wires back on | COO **and** the CISO, together | When the cause is found and fixed |
 
 One of the two heads is on call at all times. The Wire Fraud Monitoring Policy lists the alarms that reach them.
 
@@ -92,4 +92,4 @@ A wire that has been sent cannot be cancelled. The bank can only ask for the mon
 
 ## Not covered here
 
-NYDFS 500.16(a)(2) also requires a business continuity and disaster recovery plan. It is not written yet.
+NYDFS 500.16(a)(2) also requires a business continuity and disaster recovery plan. See the [recovery plan](../09-recovery-plan/recovery-plan.md), a draft.

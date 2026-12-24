@@ -44,9 +44,9 @@ The customers for all 3 self-approved wires say they asked for them. But one per
 | # | Action | Owner | By |
 |---|---|---|---|
 | 1 | Remove W-04's create right and tell the CISO | Head of IT | Same day |
-| 2 | Call the customers for wires 4 and 8, on the number on file. W-04 does not make the calls | Head of Operations | Same day |
-| 3 | **System block: the person who created a wire can never approve it, whatever rights they hold** | Head of Operations | 2027-01-29 |
-| 4 | System hold: a wire over $5,000 is not released until an accepted confirmation is recorded | Head of Operations | 2027-01-29 |
+| 2 | Call the customers for wires 4 and 8, on the number on file. W-04 does not make the calls | Chief Operating Officer (COO) | Same day |
+| 3 | **System block: the person who created a wire can never approve it, whatever rights they hold** | COO | 2027-01-29 |
+| 4 | System hold: a wire over $5,000 is not released until an accepted confirmation is recorded | COO | 2027-01-29 |
 | 5 | Every temporary right gets an end date and removes itself | Head of IT | 2027-01-29 |
 
 Until the block is live, a second supervisor checks every wire approval at the end of each day.

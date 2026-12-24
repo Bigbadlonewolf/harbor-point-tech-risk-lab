@@ -26,7 +26,7 @@ A change is anything that alters a bank system: an update, a patch, new code or 
 
 | Change | Approver | Backup |
 |---|---|---|
-| Core banking or wires | Head of IT **and** Head of Operations | CISO |
+| Core banking or wires | Head of IT **and** Chief Operating Officer (COO) | CISO |
 | Everything else | Head of IT | CISO |
 
 An emergency is an outage, an attack, or a security fix that cannot wait.
