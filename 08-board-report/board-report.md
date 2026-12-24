@@ -34,11 +34,21 @@ The bank cannot certify that it met New York's cybersecurity rules in 2026. One 
 | System changes that broke a rule | 0 | 5 of 8 |
 | NYDFS sections met | 16 | 2 |
 
+## What it could cost
+
+Rough guesses, not forecasts. See the [dollar estimates](../10-dollar-estimates/dollar-estimates.md).
+
+| Risk | Likely loss per year today | After the fix |
+|---|---|---|
+| One person sends a wire alone | $500,000 | $150,000 |
+| Core banking goes down | $238,000 | $102,000 |
+| A late patch lets ransomware in | $833,000 | $357,000 |
+
 ## Other top risks
 
-Management is fixing these and does not need a decision today. There are 20 technology risks: 1 critical, 17 high and 2 medium.
+Management is fixing these and does not need a decision today. There are 20 technology risks: 18 high and 2 medium.
 
-- **Late critical patches (critical, 16 of 25).** Attackers use known holes to get in. Patching moves to every 2 weeks by February 26, 2027.
+- **Late critical patches (high, 12 of 25).** Attackers use known holes to get in. Patching moves to every 2 weeks by February 26, 2027.
 - **Unapproved system changes (high, 15 of 25).** Developers lose the right to release their own work by February 26, 2027.
 - **The disaster recovery plan is a draft and has never been tested.** Testing is due May 31, 2027, which is after the April filing. The filing will say so.
 

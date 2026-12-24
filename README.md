@@ -9,7 +9,7 @@ Harbor Point is a New York bank with 6 branches, about 180 staff and $1.5B in as
 ## Findings so far
 
 - **The bank cannot certify NYDFS compliance for 2026.** It met 2 of 16 sections, partly met 9 and did not meet 5. It must file an Acknowledgment of Noncompliance by April 15, 2027. [Gap assessment](07-gap-assessment/nydfs-500-gap-assessment.md)
-- **20 technology risks:** 1 critical, 17 high, 2 medium. Each has an owner, a decision and a due date.
+- **20 technology risks:** 18 high, 2 medium. Each has an owner, a decision and a due date.
 - **Leavers keep access.** 3 of 8 still had access to core banking after their last day. One account was used after the person left. [Test 01](05-control-tests/test-01-leaver-access.md)
 - **One person can send a wire alone.** A supervisor created and approved 3 wires, all just under the $5,000 confirmation limit. [Test 02](05-control-tests/test-02-wire-two-person-rule.md)
 - **System changes go live without checks.** 5 of 8 broke a rule. One developer changed the wire system with no approval. [Test 03](05-control-tests/test-03-system-changes.md)
@@ -38,9 +38,9 @@ One employee can create and approve the same wire.
 | [07-gap-assessment](07-gap-assessment) | NYDFS 500, section by section, with a fix plan |
 | [08-board-report](08-board-report) | One-page report to the board, with three decisions |
 | [09-recovery-plan](09-recovery-plan) | What the bank does if the core system fails or the main office closes |
+| [10-dollar-estimates](10-dollar-estimates) | What three of the top risks could cost each year |
 | [FRAMEWORK.md](FRAMEWORK.md) | Frameworks, method and scoring |
 
 ## Not done yet
 
-- Dollar estimates for the top 3 risks
 - Internal audit

@@ -12,7 +12,7 @@
 | NIST CSF 2.0 | Organizing the program |
 | NIST IR 8286 Rev. 1 | Writing and reporting risks |
 | NIST SP 800-53 | Control detail and testing |
-| FAIR | Dollar estimates for the top 3 risks. Not done yet |
+| FAIR | Dollar estimates for three top risks |
 
 ## Method
 
