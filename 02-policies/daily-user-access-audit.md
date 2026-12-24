@@ -2,7 +2,7 @@
 
 > Fictional bank. Lab simulation.
 
-**Owner:** CISO (fictional) | **Author:** Lanre Oluokun, Technology Risk Officer (lab role) | **Approver:** Board of Directors, every year | **Status:** Draft, not approved | **Version:** 0.1 | **Date:** 2026-12-21
+**Owner:** CISO (fictional) | **Author:** Lanre Oluokun, Technology Risk Officer (lab role) | **Approver:** Board of Directors, every year | **Status:** Draft, not approved | **Version:** 0.2 | **Date:** 2026-12-24
 
 **Sits under:** Access Control Policy, rule AC-13
 
@@ -45,7 +45,7 @@ If all three match, nothing happens. If they don't, the script raises an excepti
 | Account with no owner | Turn it off | 2 working days |
 | Account not used for 60 days | Turn it off | 5 working days |
 
-Extra access a manager approves has an end date, 90 days at most. The script flags it again when it ends.
+Extra access a manager approves has an end date, 90 days at most. The script flags it again when it ends. Admin access is different: it ends after 4 hours at most (AC-20).
 
 ## Role matrix (sample)
 

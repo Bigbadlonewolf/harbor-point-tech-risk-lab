@@ -2,7 +2,7 @@
 
 > Fictional bank. Lab simulation.
 
-**Owner:** CISO (fictional) | **Author:** Lanre Oluokun, Technology Risk Officer (lab role) | **Approver:** Board of Directors, every year | **Status:** Draft, not approved | **Version:** 0.3 | **Date:** 2026-12-24
+**Owner:** CISO (fictional) | **Author:** Lanre Oluokun, Technology Risk Officer (lab role) | **Approver:** Board of Directors, every year | **Status:** Draft, not approved | **Version:** 0.4 | **Date:** 2026-12-24
 
 ## Purpose
 
@@ -20,7 +20,7 @@ All staff, contractors and vendors. All bank systems, including those run by ven
 | AC-02 | Staff get only the access their job needs. Their manager approves it in writing. | 500.7(a)(1) | AC-2, AC-6 |
 | AC-03 | No one approves their own access. | 500.7(a)(1) | AC-5 |
 | AC-04 | Everyone uses MFA on every bank system. | 500.12(a) | IA-2 |
-| AC-05 | Admins have a separate admin account. They use it only for admin work. | 500.7(a)(2), (a)(3) | AC-6 |
+| AC-05 | Admin access is used only for admin work. | 500.7(a)(2), (a)(3) | AC-6 |
 | AC-06 | Admin and wire access is reviewed every quarter. | 500.7(a)(4) | AC-2 |
 | AC-07 | All other access is reviewed every year. | 500.7(a)(4) | AC-2 |
 | AC-08 | Access that is no longer needed is removed within 5 working days of the review. | 500.7(a)(4) | AC-2 |
@@ -34,8 +34,26 @@ All staff, contractors and vendors. All bank systems, including those run by ven
 | AC-16 | Staff rotate to a different role inside their department every 6 months. The old access is removed the same day (AC-09). | 500.7(a)(1) | AC-5, AT-3 |
 | AC-17 | Every bank computer runs data loss prevention (DLP). It blocks customer data going to unapproved websites, AI tools and email. | 500.14(a)(1) | SC-7, SI-4 |
 | AC-18 | Every transaction posted by staff is called over by 10 a.m. the next business day. | None. Bank internal control | AC-5, AU-6 |
+| AC-19 | No shared accounts. Every person uses their own login. The one exception is the sealed emergency account below. | 500.7(a)(1) | IA-2, AC-2 |
+| AC-20 | No one has admin access all the time. A user asks for it, someone else approves it, and it ends by itself after 4 hours at most. Everything done in that time is logged. | 500.7(a)(2), (a)(3) | AC-2, AC-6 |
 
 **Law or bank rule?** The law says staff get only the access their job needs. It does not say two people must handle every wire. The two-person rule (AC-01) is the bank's own way to meet it.
+
+## Admin access for a limited time (AC-20)
+
+This is called just-in-time (JIT) access. **It is not set up yet.**
+
+- **Why:** a stolen login is worth much less if it has no admin access most of the time.
+- **Longer jobs:** the user asks again, and someone approves again.
+- **Keeping it running:** the JIT system has a backup copy, tested regularly.
+- **If both fail:** the bank has one sealed emergency account. Without it, nobody could get in to fix the problem.
+
+**The emergency account:**
+
+1. It is used only when JIT is down.
+2. Two people must open it together.
+3. Any login alerts the CISO at once.
+4. The password is changed after every use, and the use is reviewed.
 
 ## Daily call-over (AC-18)
 
