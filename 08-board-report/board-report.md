@@ -1,0 +1,50 @@
+# Technology Risk Report to the Board
+
+> Fictional bank. Lab simulation. All facts and numbers are made up.
+
+**From:** Lanre Oluokun, Technology Risk Officer (lab role) | **For:** January 2027 board meeting | **Status:** Draft, not presented | **Version:** 0.1 | **Date:** 2026-12-24
+
+## Summary
+
+The bank cannot certify that it met New York's cybersecurity rules in 2026. One employee sent three wires alone, which the board has said must never happen. The core banking vendor cannot recover as fast as the bank needs. We ask the board for three decisions.
+
+## What the board must know
+
+**1. We cannot certify for 2026.** Of 16 sections of NYDFS 500, the bank met 2, partly met 9 and did not meet 5. The CEO and CISO must sign an Acknowledgment of Noncompliance by April 15, 2027. Signing the certification instead would be a false statement to the regulator.
+
+**2. One employee sent three wires alone.** A supervisor created and approved them. The board has zero tolerance for this. The customers say they asked for all three, and no loss was found. But the system would have let a thief do the same.
+
+**3. The core banking vendor is too slow to recover.** The bank needs its core system back in 4 hours. The vendor promises 8, its last test took 11, and it has refused to change its standard contract. Until it is back, customers cannot reach their money. The bank cannot bear an outage of 8 hours or more.
+
+## Decisions we ask for
+
+| # | We ask the board to | By |
+|---|---|---|
+| 1 | Direct management to file an accurate Acknowledgment of Noncompliance, backed by evidence, with a fix date for every gap | 2027-04-15 |
+| 2 | Require a system block that stops anyone approving a wire they created, and order an independent review of the three wires | Block 2027-01-29. Review 2027-02-26 |
+| 3 | Back a two-track plan for the vendor, with a monthly report to the board. Track 1: the vendor proves it can recover in 8 hours and prices a 4-hour service. Track 2: management asks at least 3 other vendors for 4 hours. If the current vendor will not commit to 4 hours, we move | New test 2027-03-31. Stay or move 2027-06-11 |
+
+## The numbers to watch
+
+| Measure | Target | Now |
+|---|---|---|
+| Wires created and approved by the same person | 0 | 3 |
+| Hours for the vendor to recover core banking | 4 | 11 |
+| Leavers who kept access after their last day | 0 | 3 of 8 |
+| System changes that broke a rule | 0 | 5 of 8 |
+| NYDFS sections met | 16 | 2 |
+
+## Other top risks
+
+Management is fixing these and does not need a decision today. There are 20 technology risks: 1 critical, 17 high and 2 medium.
+
+- **Late critical patches (critical, 16 of 25).** Attackers use known holes to get in. Patching moves to every 2 weeks by February 26, 2027.
+- **Unapproved system changes (high, 15 of 25).** Developers lose the right to release their own work by February 26, 2027.
+- **No disaster recovery plan.** Due May 31, 2027, which is after the April filing. The filing will say so.
+
+## What we do not know yet
+
+- What the fixes will cost.
+- Who used a former wire clerk's account on November 16. No wires were sent from it.
+
+**Details:** [gap assessment](../07-gap-assessment/nydfs-500-gap-assessment.md), [risk register](../03-risk-register/risk-register.md), [wire test](../05-control-tests/test-02-wire-two-person-rule.md), [vendor review](../04-risk-decisions/vendor-review-core-processor.md)

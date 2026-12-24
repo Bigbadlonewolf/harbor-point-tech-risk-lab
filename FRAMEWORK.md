@@ -21,7 +21,7 @@
 3. Decide on each risk: mitigate, transfer, accept or avoid.
 4. Test the controls and record what failed.
 5. Measure the gaps against NYDFS 500.
-6. Report to the board on one page. Not done yet.
+6. Report to the board on one page.
 
 ## Scoring
 

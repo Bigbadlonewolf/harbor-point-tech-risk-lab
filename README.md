@@ -4,6 +4,8 @@
 
 Harbor Point is a New York bank with 6 branches, about 180 staff and $1.5B in assets. Its 2026 NYDFS exam found weak access controls and an out-of-date risk assessment. This repo sets the bank's rules, ranks its risks and tests its controls.
 
+**Short on time? Read the [board report](08-board-report/board-report.md).**
+
 ## Findings so far
 
 - **The bank cannot certify NYDFS compliance for 2026.** It met 2 of 16 sections, partly met 9 and did not meet 5. It must file an Acknowledgment of Noncompliance by April 15, 2027. [Gap assessment](07-gap-assessment/nydfs-500-gap-assessment.md)
@@ -34,10 +36,11 @@ One employee can create and approve the same wire.
 | [05-control-tests](05-control-tests) | Three control tests with their data |
 | [06-privacy](06-privacy) | Privacy assessment of the software that monitors staff computers |
 | [07-gap-assessment](07-gap-assessment) | NYDFS 500, section by section, with a fix plan |
+| [08-board-report](08-board-report) | One-page report to the board, with three decisions |
 | [FRAMEWORK.md](FRAMEWORK.md) | Frameworks, method and scoring |
 
 ## Not done yet
 
 - Business continuity and disaster recovery plan
 - Dollar estimates for the top 3 risks
-- Internal audit and one-page board report
+- Internal audit
