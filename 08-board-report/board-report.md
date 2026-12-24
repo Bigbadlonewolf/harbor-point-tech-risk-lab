@@ -10,7 +10,7 @@ The bank cannot certify that it met New York's cybersecurity rules in 2026. One 
 
 ## What the board must know
 
-**1. We cannot certify for 2026.** Of 16 sections of NYDFS 500, the bank met 2, partly met 9 and did not meet 5. The CEO and CISO must sign an Acknowledgment of Noncompliance by April 15, 2027. Signing the certification instead would be a false statement to the regulator.
+**1. We cannot certify for 2026.** Of 16 sections of NYDFS 500, the bank met 2, partly met 7 and did not meet 7. The CEO and CISO must sign an Acknowledgment of Noncompliance by April 15, 2027. Signing the certification instead would be a false statement to the regulator.
 
 **2. One employee sent three wires alone.** A supervisor created and approved them. The board has zero tolerance for this. The customers say they asked for all three, and no loss was found. But the system would have let a thief do the same.
 

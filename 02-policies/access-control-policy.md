@@ -29,9 +29,9 @@ All staff, contractors and vendors. All bank systems, including those run by ven
 | AC-11 | Remote control tools are off unless IT has approved and secured them. | 500.7(a)(5) | AC-17 |
 | AC-12 | Passwords follow the bank's written password standard. | 500.7(b) | IA-5 |
 | AC-13 | User access is checked against job role every working day. See the Daily User Access Audit Policy. | 500.7(a)(4) | AC-2, AC-6 |
-| AC-14 | A wire over $5,000 started by staff is not released until the customer confirms it. See the table below. | 500.3 | AC-3 |
-| AC-15 | Wires go out only from 8 a.m. to 6 p.m. on business days, and are scored for fraud first. See the Wire Fraud Monitoring Policy. | 500.3, 500.14(a)(1) | AC-3, SI-4 |
-| AC-16 | Staff rotate to a different role inside their department every 6 months. The old access is removed the same day (AC-09). | 500.7(a)(1), 500.10 | AC-5, AT-3 |
+| AC-14 | A wire over $5,000 started by staff is not released until the customer confirms it. See the table below. | None. Bank internal control | AC-3 |
+| AC-15 | Wires go out only from 8 a.m. to 6 p.m. on business days, and are scored for fraud first. See the Wire Fraud Monitoring Policy. | 500.14(a)(1) | AC-3, SI-4 |
+| AC-16 | Staff rotate to a different role inside their department every 6 months. The old access is removed the same day (AC-09). | 500.7(a)(1) | AC-5, AT-3 |
 | AC-17 | Every bank computer runs data loss prevention (DLP). It blocks customer data going to unapproved websites, AI tools and email. | 500.14(a)(1) | SC-7, SI-4 |
 | AC-18 | Every transaction posted by staff is called over by 10 a.m. the next business day. | None. Bank internal control | AC-5, AU-6 |
 

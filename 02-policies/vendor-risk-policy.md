@@ -28,7 +28,7 @@ This policy sets the security terms vendors must meet. The bank stays responsibl
 | VR-06 | Vendors report incidents on time. See the table below. | 500.11(b)(3) | IR-6, SR-8 |
 | VR-07 | Vendors state in the contract that their security meets the bank's minimum rules. | 500.11(b)(4) | SA-9 |
 | VR-08 | Vendors get only the access they need. It ends when the contract ends. | 500.7(a)(1) | AC-6, PS-7 |
-| VR-09 | Every critical vendor has an exit plan. | 500.11(a) | CP-2 |
+| VR-09 | Every critical vendor has an exit plan. | None. Bank internal control | CP-2 |
 
 ## When a critical vendor must tell the bank
 

@@ -68,12 +68,12 @@ The limit counts all app wires in any 24 hours, not each wire.
 
 | # | Rule | NYDFS 500 | NIST 800-53 |
 |---|---|---|---|
-| WF-01 | The system blocks any wire outside 8 a.m. to 6 p.m. on business days. | 500.3 | AC-3 |
+| WF-01 | The system blocks any wire outside 8 a.m. to 6 p.m. on business days. | None. Bank internal control | AC-3 |
 | WF-02 | Every wire is scored before it goes. | 500.14(a)(1) | SI-4 |
-| WF-03 | The AI can hold a wire. It can never release one. | 500.3 | AC-3 |
+| WF-03 | The AI can hold a wire. It can never release one. | None. Bank internal control | AC-3 |
 | WF-04 | The reviewer is not the initiator or the verifier of that wire. | 500.7(a)(1) | AC-5 |
 | WF-05 | The reviewer writes down the reason for every decision. | 500.6 | AU-6 |
-| WF-06 | If the AI is down, a human reviews every wire before it goes. | 500.3 | SI-17 |
+| WF-06 | If the AI is down, a human reviews every wire before it goes. | None. Bank internal control | SI-17 |
 | WF-07 | Only the COO and the CISO together can change the time lock or the hold score. | 500.7(a)(1) | AC-5, CM-3 |
 | WF-08 | App wires follow the table above. | 500.12, 500.14(a)(1) | IA-2, SI-4 |
 

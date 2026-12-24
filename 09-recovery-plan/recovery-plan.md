@@ -91,6 +91,7 @@ Every branch and team keeps a paper copy of this plan and a phone list.
 
 ## What is not decided yet
 
+- Three things NYDFS requires in this plan are missing: a list of essential data and staff, how backups are made and stored offsite, and a list of vendors the bank cannot recover without.
 - How fast each other system must come back. Only core banking has a target.
 - The Manhattan office is not rented, and the backup cloud site is not built.
 - Whether the ATM network can set the $200 cap within an hour.

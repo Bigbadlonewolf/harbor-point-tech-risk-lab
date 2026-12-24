@@ -8,7 +8,7 @@ Harbor Point is a New York bank with 6 branches, about 180 staff and $1.5B in as
 
 ## Findings so far
 
-- **The bank cannot certify NYDFS compliance for 2026.** It met 2 of 16 sections, partly met 9 and did not meet 5. It must file an Acknowledgment of Noncompliance by April 15, 2027. [Gap assessment](07-gap-assessment/nydfs-500-gap-assessment.md)
+- **The bank cannot certify NYDFS compliance for 2026.** It met 2 of 16 sections, partly met 7 and did not meet 7. It must file an Acknowledgment of Noncompliance by April 15, 2027. [Gap assessment](07-gap-assessment/nydfs-500-gap-assessment.md)
 - **20 technology risks:** 18 high, 2 medium. Each has an owner, a decision and a due date.
 - **Leavers keep access.** 3 of 8 still had access to core banking after their last day. One account was used after the person left. [Test 01](05-control-tests/test-01-leaver-access.md)
 - **One person can send a wire alone.** A supervisor created and approved 3 wires, all just under the $5,000 confirmation limit. [Test 02](05-control-tests/test-02-wire-two-person-rule.md)

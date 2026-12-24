@@ -2,11 +2,11 @@
 
 > Fictional bank. Lab simulation. The facts about the bank are made up.
 
-**Author:** Lanre Oluokun, Technology Risk Officer (lab role) | **Period:** calendar year 2026 | **Status:** Draft, not approved | **Version:** 0.2 | **Date:** 2026-12-24
+**Author:** Lanre Oluokun, Technology Risk Officer (lab role) | **Period:** calendar year 2026 | **Status:** Draft, not approved | **Version:** 0.3 | **Date:** 2026-12-24
 
 ## The answer
 
-**The bank cannot certify for 2026.** Of 16 sections, it met 2, partly met 9 and did not meet 5. It must file an Acknowledgment of Noncompliance by April 15, 2027, with a fix date for each gap.
+**The bank cannot certify for 2026.** Of 16 sections, it met 2, partly met 7 and did not meet 7. It must file an Acknowledgment of Noncompliance by April 15, 2027, with a fix date for each gap.
 
 ## How sections were marked
 
@@ -19,7 +19,7 @@
 | Section | Mark | Why |
 |---|---|---|
 | 500.2 Security program | Partly met | Tools and a team are in place, but the risk assessment behind them is out of date |
-| 500.3 Policies | **Not met** | 7 policies are written. None is approved |
+| 500.3 Policies | **Not met** | 7 policies are written. None is approved. The law lists 15 areas, and at least 5 have no policy at all: data retention, the asset list, training, physical security and customer privacy |
 | 500.4 CISO | Partly met | The bank has a qualified CISO, but the board got no written report in 2026 |
 | 500.5 Vulnerabilities | Partly met | Systems are scanned every month, but there was no penetration test, and critical patches often passed the bank's 7-day limit |
 | 500.6 Records | Partly met | Transaction records are kept for 5 years. Login records are deleted after 1 year, and the law says 3 |
@@ -29,9 +29,9 @@
 | 500.10 Security staff | Met | The team is qualified and trained. One weakness: only one person knows a key system |
 | 500.11 Vendors | **Not met** | The vendor policy is not approved, and contracts do not say how fast a vendor must report an incident |
 | 500.12 MFA | Partly met | MFA is on most systems, but not the loan system. The CISO has not approved another control in writing |
-| 500.13 Assets and old data | Partly met | There is a list of systems, but no owners on it. Old customer data is never deleted |
+| 500.13 Assets and old data | **Not met** | There is a list of systems, but no owners on it and no written policy behind it. Old customer data is never deleted |
 | 500.14 Monitoring and training | Partly met | All staff were trained, but nobody noticed a former employee's account being used |
-| 500.15 Encryption | Partly met | Data is encrypted when sent, but some stored customer data is not |
+| 500.15 Encryption | **Not met** | Data is encrypted when sent, but some stored customer data is not. There is no written encryption policy, and the law asks for one |
 | 500.16 Incidents and recovery | **Not met** | The incident plan and the [recovery plan](../09-recovery-plan/recovery-plan.md) are drafts. Neither is approved or tested, and there was no restore test in the last year |
 | 500.17 Telling NYDFS | Met | Last April's filing was on time, and no incident has been confirmed as reportable. One is open: Legal must decide on the November 16 login |
 
@@ -53,6 +53,7 @@
 | 12 | Hire a tester for a penetration test | 500.5 | CISO | 2027-03-31 |
 | 13 | Put 24-hour incident notice in every critical vendor contract | 500.11 | CISO | 2027-04-30 |
 | 14 | Approve and test the recovery plan | 500.16 | COO | 2027-05-31 |
+| 15 | Write and approve the missing policies: encryption, data retention, the asset list, training, physical security and customer privacy | 500.3, 500.13, 500.15 | CISO | 2027-03-31 |
 
 Fixes 13 and 14 finish after the April filing. The filing must say so.
 

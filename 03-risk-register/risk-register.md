@@ -62,7 +62,7 @@ Likelihood (1-5) x Impact (1-5). The scales are in the Risk Appetite Statement.
 | R03 | Our limit is 4 hours. The vendor promises 8. Its last test took 11 | Manual mode in branches. New vendor test by 2027-03-31. Search for another vendor. See RA-02 | VR-03, VR-06, VR-09 | 500.11, 500.16 | GV.SC |
 | R10 | HR tells IT by email, sometimes late. Test 01 found 3 of 8 leavers kept access | HR feed to IT. Daily check | AC-10, UA-01 | 500.7 | PR.AA |
 | R11 | No role matrix. Reviews are late | Build the role matrix. Start the daily check | AC-09, UA-01 to UA-03 | 500.7 | PR.AA |
-| R15 | Callbacks happen, but are not required. Test 02 found 2 of 5 wires over $5,000 not properly confirmed | Confirm every staff-started wire over $5,000 by phone or in person | AC-14 | 500.3 | PR.AA |
+| R15 | Callbacks happen, but are not required. Test 02 found 2 of 5 wires over $5,000 not properly confirmed | Confirm every staff-started wire over $5,000 by phone or in person | AC-14 | None. Bank internal control | PR.AA |
 | R02 | The AI system is not bought yet | Buy and test the system. Train reviewers. Check samples every month | WF-02 to WF-05 | 500.14 | DE.CM |
 | R09 | The 2026 exam already found gaps | File an Acknowledgment of Noncompliance with a fix plan | None yet | 500.17 | GV.OC |
 | R12 | The 2026 exam found this | Approve this register. Update it every year | None yet | 500.9 | ID.RA |
