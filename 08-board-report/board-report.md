@@ -14,7 +14,7 @@ The bank cannot certify that it met New York's cybersecurity rules in 2026. One 
 
 **2. One employee sent three wires alone.** A supervisor created and approved them. The board has zero tolerance for this. The customers say they asked for all three, and no loss was found. But the system would have let a thief do the same.
 
-**3. The core banking vendor is too slow to recover.** The bank needs its core system back in 4 hours. The vendor promises 8, its last test took 11, and it has refused to change its standard contract. Until it is back, customers cannot reach their money. The bank cannot bear an outage of 8 hours or more.
+**3. The core banking vendor is too slow to recover.** The bank needs its core system back in 4 hours. The vendor promises 8, its last test took 11, and it has refused to change its standard contract. Until it is back, customers cannot reach their money. A few hours does serious harm. A full day could threaten the bank.
 
 ## Decisions we ask for
 

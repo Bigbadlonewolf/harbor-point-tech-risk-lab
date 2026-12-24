@@ -53,7 +53,7 @@ No harm was found. The control still failed, because the next change could be a 
 | 1 | Save the C-8 code and logs, then roll it back. Someone other than Dev-2 does it, with approval | Head of IT | Same day |
 | 2 | Review C-2, C-3, C-5 and C-6 one by one, and keep or roll back each. C-5 fixes a security hole, so it stays on while it is reviewed | Head of IT | 2027-01-08 |
 | 3 | **Remove release rights from all developers. The release tool refuses any change with no approval or with the same builder and releaser** | Head of IT | 2027-02-26 |
-| 4 | Approve the [change management policy](../02-policies/change-management-policy.md) and train all IT staff on it | CISO | 2027-01-29 |
+| 4 | Approve the [change management policy](../02-policies/change-management-policy.md) and train all IT staff on it | Board approves. CISO trains | 2027-02-26 |
 
 Until action 3 is done, the Head of IT compares every live change with its approval each week.
 

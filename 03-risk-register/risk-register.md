@@ -68,7 +68,7 @@ Likelihood (1-5) x Impact (1-5). The scales are in the Risk Appetite Statement.
 | R12 | The 2026 exam found this | Approve this register. Update it every year | None yet | 500.9 | ID.RA |
 | R13 | Contracts say 'reasonable time' | Put 24 hours and 1 hour in every critical contract | VR-06 | 500.11 | GV.SC |
 | R19 | MFA at login only. No daily cap and no holds | Cap app wires at $2,500 in 24 hours. MFA again on higher limits. Hold high scores and recent changes | WF-08 | 500.12, 500.14 | DE.CM |
-| R14 | No approved disaster recovery plan. No backup site | Build a warm site in the cloud. Rent a recovery office in Manhattan. Set up work from home. Write and test the plan | None yet | 500.16 | RC.RP |
+| R14 | The recovery plan is a draft and untested. No backup site | Build a warm site in the cloud. Rent a recovery office in Manhattan. Set up work from home. Approve and test the recovery plan | None yet | 500.16 | RC.RP |
 | R18 | No rule. No block | Put DLP on every bank computer. Block customer data going to unapproved sites. Give staff one approved AI tool | AC-17 | 500.14 | PR.DS |
 | R17 | The system is cut off from the internet. Replacement is due in 12 months | Put an MFA gateway in front of it by 2027-01-29. Replace the system. See RA-01 | AC-04 | 500.12(b) | PR.AA |
 | R16 | Nothing is written down | Rotate roles inside the department every 6 months. Write a runbook at every handover | AC-16 | 500.10 | GV.RR |

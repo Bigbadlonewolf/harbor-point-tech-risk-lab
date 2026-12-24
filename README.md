@@ -39,8 +39,12 @@ One employee can create and approve the same wire.
 | [08-board-report](08-board-report) | One-page report to the board, with three decisions |
 | [09-recovery-plan](09-recovery-plan) | What the bank does if the core system fails or the main office closes |
 | [10-dollar-estimates](10-dollar-estimates) | What three of the top risks could cost each year |
+| [11-internal-audit](11-internal-audit) | Who checks the bank, the branch audit, and mistakes found in these files |
 | [FRAMEWORK.md](FRAMEWORK.md) | Frameworks, method and scoring |
 
 ## Not done yet
 
-- Internal audit
+- Board approval. Every document is a draft
+- A real branch audit. Only the plan is written
+- Retests after the fixes
+- Anti-money-laundering monitoring (NYDFS Part 504)

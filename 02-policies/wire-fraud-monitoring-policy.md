@@ -2,7 +2,7 @@
 
 > Fictional bank. Lab simulation.
 
-**Owner:** Chief Operating Officer (COO) (fictional) | **Author:** Lanre Oluokun, Technology Risk Officer (lab role) | **Approver:** Board of Directors, every year | **Status:** Draft, not approved | **Version:** 0.1 | **Date:** 2026-12-21
+**Owner:** Chief Operating Officer (COO) (fictional) | **Author:** Lanre Oluokun, Technology Risk Officer (lab role) | **Approver:** Board of Directors, every year | **Status:** Draft, not approved | **Version:** 0.2 | **Date:** 2026-12-24
 
 **Sits under:** Access Control Policy, rule AC-15
 
@@ -16,7 +16,7 @@ This policy sets how the bank checks wires for fraud before they leave. Once a w
 2. **AI score.** Every wire gets a fraud score before it goes.
 3. **Hold.** A high score holds the wire.
 4. **Human review.** A trained reviewer releases or rejects it.
-5. **Alarm.** Signs of an attack go to the on-call head of operations, day or night.
+5. **Alarm.** Signs of an attack go to the COO or the Regional Head of Operations, whoever is on call, day or night.
 
 Harbor Point buys the AI system from a vendor. It does not build it.
 
@@ -81,11 +81,11 @@ The limit counts all app wires in any 24 hours, not each wire.
 
 | Event | Who is told |
 |---|---|
-| Staff try to release a wire outside hours | On-call head of operations, at once |
-| 5 or more high scores within 30 minutes | On-call head of operations, at once |
+| Staff try to release a wire outside hours | COO or Regional Head of Operations, whoever is on call, at once |
+| 5 or more high scores within 30 minutes | COO or Regional Head of Operations, whoever is on call, at once |
 | The AI system stops working | IT and the COO, at once |
 
-The head of operations then follows the Incident Response Policy and can stop all wires.
+The person on call then follows the Incident Response Policy and can stop all wires.
 
 ## What the vendor must do
 

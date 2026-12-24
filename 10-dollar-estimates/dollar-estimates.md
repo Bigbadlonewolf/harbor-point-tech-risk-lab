@@ -54,6 +54,6 @@ That survey covers only firms that were hit. It does not show how often a bank l
 
 - One person chose these numbers. A real estimate asks fraud, operations, finance and IT staff.
 - The studies cover many countries and industries, not small New York banks.
-- The register scores R01 and R03 one level higher than these likely losses. It scores a bad case, and this page uses a likely one. Check both scores at the next review.
+- The register scores R01 and R03 one level higher than these likely losses. It scores a bad case and counts harm this page leaves out, such as fines and lost trust. Check both scores at the next review.
 - We have no prices for the fixes yet.
 - Fines, lawsuits and lost reputation are left out.

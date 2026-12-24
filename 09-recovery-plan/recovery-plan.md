@@ -18,7 +18,7 @@ Whoever starts it writes down the time and tells the other two. IT, Compliance a
 
 ## Plan A: the core system is down
 
-The bank needs core banking back in 4 hours. It cannot bear 8 hours or more. Branches move to paper after 1 hour.
+The bank needs core banking back in 4 hours. The longest it can bear is under 24 hours. Branches move to paper after 1 hour.
 
 ### What tellers do
 

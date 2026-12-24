@@ -2,13 +2,13 @@
 
 > Fictional bank and vendor. Lab simulation.
 
-**Risk:** R03 | **Author:** Lanre Oluokun, Technology Risk Officer (lab role) | **Status:** ON HOLD, not signed | **Version:** 0.2 | **Date:** 2026-12-21 | **Expires:** 6 months after signing
+**Risk:** R03 | **Author:** Lanre Oluokun, Technology Risk Officer (lab role) | **Status:** ON HOLD, not signed | **Version:** 0.3 | **Date:** 2026-12-24 | **Expires:** 6 months after signing
 
 ## On hold
 
 The vendor promises 8 hours. Its last recovery test took 11. The CEO should not accept 8 hours until a new test proves it. See the core processor vendor review. The 6 months start on the day the CEO signs, so the end date will be reset.
 
-Eight hours is also as long as the bank can bear. So the CEO signs only if the test passes **and** manual mode works in every branch.
+Eight hours does serious harm. So the CEO signs only if the test passes **and** manual mode works in every branch.
 
 Manual mode and the vendor search go ahead now.
 
@@ -29,7 +29,7 @@ The vendor does agree to our other terms: 24 hours for incidents, 1 hour for out
 |---|---|
 | **Accept 8 hours for 6 months, with a manual way to work** | **Chosen.** Customers can still get cash |
 | **Look for a new vendor** | **Chosen.** Gives the bank an exit if the vendor will not improve |
-| Raise our own limit to 8 hours | Not chosen. The business impact analysis scores an 8-hour outage at 5, the worst score |
+| Raise our own limit to 8 hours | Not chosen. The harm is already serious at 4 hours, and it grows |
 | Leave the vendor now | Not possible. A change takes a year or more |
 
 ## How branches work during an outage
