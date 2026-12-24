@@ -2,7 +2,7 @@
 
 > Fictional bank. Lab simulation. All facts and numbers are made up.
 
-**From:** Lanre Oluokun, Technology Risk Officer (lab role) | **For:** January 2027 board meeting | **Status:** Draft, not presented | **Version:** 0.1 | **Date:** 2026-12-24
+**From:** Lanre Oluokun, Technology Risk Officer (lab role) | **For:** January 2027 board meeting | **Status:** Draft, not presented | **Version:** 0.2 | **Date:** 2026-12-24
 
 ## Summary
 
@@ -10,11 +10,11 @@ The bank cannot certify that it met New York's cybersecurity rules in 2026. One 
 
 ## What the board must know
 
-**1. We cannot certify for 2026.** Of 16 sections of NYDFS 500, the bank met 2, partly met 7 and did not meet 7. The CEO and CISO must sign an Acknowledgment of Noncompliance by April 15, 2027. Signing the certification instead would be a false statement to the regulator.
+**1. We cannot certify for 2026.** Of 16 sections of NYDFS 500, the bank met 2, partly met 7 and did not meet 7. The law asks if the bank "materially complied". These gaps are too serious to say yes. The CEO and CISO must sign an Acknowledgment of Noncompliance by April 15, 2027. Signing the certification instead would be a false statement to the regulator.
 
 **2. One employee sent three wires alone.** A supervisor created and approved them. The board has zero tolerance for this. The customers say they asked for all three, and no loss was found. But the system would have let a thief do the same.
 
-**3. The core banking vendor is too slow to recover.** The bank needs its core system back in 4 hours. The vendor promises 8, its last test took 11, and it has refused to change its standard contract. Until it is back, customers cannot reach their money. A few hours does serious harm. A full day could threaten the bank.
+**3. The core banking vendor is too slow to recover.** The bank needs its core system back in 4 hours. The vendor promises 8, its last test took 11, and it has refused to change its standard contract. Until it is back, customers can take out only small amounts of cash and cannot send wires. Even that depends on a recovery plan nobody has tested. A few hours does serious harm. A full day could threaten the bank.
 
 ## Decisions we ask for
 

@@ -2,7 +2,7 @@
 
 > Fictional bank. Lab simulation.
 
-**Author:** Lanre Oluokun | **Version:** 0.2 | **Date:** 2026-12-22
+**Author:** Lanre Oluokun | **Version:** 0.3 | **Date:** 2026-12-24
 
 ## Frameworks
 
@@ -11,7 +11,7 @@
 | 23 NYCRR 500 (NYDFS) | The law the bank must follow. It wins if another framework disagrees |
 | NIST CSF 2.0 | Organizing the program |
 | NIST IR 8286 Rev. 1 | Writing and reporting risks |
-| NIST SP 800-53 | Control detail and testing |
+| NIST SP 800-53 Rev. 5 | Control detail and testing |
 | FAIR | Dollar estimates for three top risks |
 
 ## Method
@@ -31,6 +31,7 @@ Likelihood (1-5) x Impact (1-5) = 1 to 25. Each risk is scored before controls, 
 
 - Every document has an owner or author, a date and a version.
 - Every risk has an owner, a decision and a due date.
+- The NYDFS column shows which section a rule supports. The exact rule, such as a deadline, is often the bank's own choice.
 - A control counts as working only when there is evidence.
 
 ## Sources

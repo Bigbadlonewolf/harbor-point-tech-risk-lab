@@ -2,7 +2,7 @@
 
 > Fictional bank. Lab simulation.
 
-**Owner:** Chief Operating Officer (COO) (fictional) | **Author:** Lanre Oluokun, Technology Risk Officer (lab role) | **Approver:** Board of Directors, every year | **Status:** Draft, not approved | **Version:** 0.2 | **Date:** 2026-12-24
+**Owner:** Chief Operating Officer (COO) (fictional) | **Author:** Lanre Oluokun, Technology Risk Officer (lab role) | **Approver:** Board of Directors, every year | **Status:** Draft, not approved | **Version:** 0.3 | **Date:** 2026-12-24
 
 **Sits under:** Access Control Policy, rule AC-15
 
@@ -12,13 +12,15 @@ This policy sets how the bank checks wires for fraud before they leave. Once a w
 
 ## How it works
 
+**Not live yet.** The bank has not bought the AI system. It is due by June 30, 2027. This page describes how it will work.
+
 1. **Time lock.** Wires go out only from 8 a.m. to 6 p.m. on business days. Requests made at other times wait.
 2. **AI score.** Every wire gets a fraud score before it goes.
 3. **Hold.** A high score holds the wire.
 4. **Human review.** A trained reviewer releases or rejects it.
 5. **Alarm.** Signs of an attack go to the COO or the Regional Head of Operations, whoever is on call, day or night.
 
-Harbor Point buys the AI system from a vendor. It does not build it.
+Harbor Point will buy the AI system from a vendor. It will not build it.
 
 ## Wires customers start in the app
 

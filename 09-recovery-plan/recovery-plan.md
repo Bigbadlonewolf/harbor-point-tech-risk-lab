@@ -2,7 +2,7 @@
 
 > Fictional bank. Lab simulation.
 
-**Owner:** Chief Operating Officer (COO) (fictional) | **Author:** Lanre Oluokun, Technology Risk Officer (lab role) | **Approver:** Board of Directors, every year | **Status:** Draft, not approved, not tested | **Version:** 0.1 | **Date:** 2026-12-24
+**Owner:** Chief Operating Officer (COO) (fictional) | **Author:** Lanre Oluokun, Technology Risk Officer (lab role) | **Approver:** Board of Directors, every year | **Status:** Draft, not approved, not tested | **Version:** 0.2 | **Date:** 2026-12-24
 
 ## Purpose
 
@@ -55,7 +55,9 @@ At 4 hours, the CEO is told and PR informs customers. At 8 hours, the CEO decide
 
 ## Plan B: the main office is closed
 
-Branches and systems still work. Staff move to 20 desks in a rented Manhattan office, or work from home.
+**Not ready yet.** The Manhattan office is not rented.
+
+Branches and systems still work. Staff will move to 20 desks in a rented Manhattan office, or work from home.
 
 | Order | Team | Where | Why |
 |---|---|---|---|

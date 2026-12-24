@@ -2,7 +2,7 @@
 
 > Fictional bank. Lab simulation.
 
-**Owner:** CISO (fictional) | **Author:** Lanre Oluokun, Technology Risk Officer (lab role) | **Approver:** Board of Directors, every year | **Status:** Draft, not approved | **Version:** 0.1 | **Date:** 2026-12-22
+**Owner:** CISO (fictional) | **Author:** Lanre Oluokun, Technology Risk Officer (lab role) | **Approver:** Board of Directors, every year | **Status:** Draft, not approved | **Version:** 0.2 | **Date:** 2026-12-24
 
 ## Purpose
 
@@ -18,7 +18,7 @@ A change is anything that alters a bank system: an update, a patch, new code or 
 | CH-02 | A normal change is approved in writing before it goes live. | 500.3(f), (i) | CM-3 |
 | CH-03 | An emergency change can go live first. It is approved within 2 business days. | 500.3(f), (i) | CM-3 |
 | CH-04 | The person who built a change does not approve or release it. The release tool blocks it. | 500.7(a)(1) | AC-5, CM-5 |
-| CH-05 | Every change is tested before it goes live, and the result is kept. | 500.3(i), 500.8(a) | CM-3(2), CM-4 |
+| CH-05 | Every change is tested before it goes live, and the result is kept. | 500.3(i) | CM-3(2), CM-4 |
 | CH-06 | Every change has a written way to undo it. | 500.3(f), (i) | CM-3 |
 | CH-07 | Developers cannot release to live systems. | 500.7(a)(1) | AC-6, CM-5 |
 

@@ -2,7 +2,7 @@
 
 > Fictional bank. Lab simulation.
 
-**Author:** Lanre Oluokun, Technology Risk Officer (lab role) | **System:** DLP, rule AC-17 | **Risk:** R18 | **Status:** Draft, not approved | **Version:** 0.1 | **Date:** 2026-12-22
+**Author:** Lanre Oluokun, Technology Risk Officer (lab role) | **System:** DLP, rule AC-17 | **Risk:** R18 | **Status:** Draft, not approved | **Version:** 0.2 | **Date:** 2026-12-24
 
 ## The answer
 
@@ -22,7 +22,7 @@ It checks what leaves every bank computer, in the office and at home, by email, 
 | What is left out? | Medical data | The bank rarely holds it for customers. The rule would mostly catch staff's own messages |
 | What is recorded? | Only the blocked item | An investigator needs to see what almost leaked. The bank has no reason to read anything else |
 | Who can open a copy? | One trained security person, after Compliance approves each request | One person alone could read a colleague's messages out of curiosity or a grudge |
-| How long are copies kept? | 90 days, or until an open investigation ends | Long enough to investigate. A larger store of Social Security numbers is a bigger target for a thief |
+| How long are copies kept? | 90 days. Compliance can approve longer, in writing, for one open investigation | Long enough to investigate. A larger store of Social Security numbers is a bigger target for a thief |
 
 The log of who, when and which rule has no message content. It is kept for 5 years.
 

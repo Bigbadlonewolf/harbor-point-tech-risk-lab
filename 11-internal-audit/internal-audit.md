@@ -2,7 +2,7 @@
 
 > Fictional bank. Lab simulation. No branch audit has been carried out. Part 3 is a check of these files by their own author, not an audit.
 
-**Author:** Lanre Oluokun (lab role) | **Status:** Draft, not approved | **Version:** 0.1 | **Date:** 2026-12-24
+**Author:** Lanre Oluokun (lab role) | **Status:** Draft, not approved | **Version:** 0.2 | **Date:** 2026-12-24
 
 ## 1. Who checks the bank
 
@@ -17,6 +17,17 @@
 - Pairs swap branches every year, so they do not get too close to the staff.
 - Internal audit reports to the board, so the CEO cannot bury a finding.
 - The Technology Risk Officer covers the main office: IT, wires and developers. All three failed tests started there.
+
+**Who checks the Technology Risk Officer**
+
+The officer writes rules and tests them, so two others check the work.
+
+| Who | What they do | Why |
+|---|---|---|
+| Head of Control and Risk | Challenges the scores and reasons before they go to the board | Sees every risk the bank faces, such as credit risk, and has the experience to judge |
+| Internal audit | Repeats some of the officer's tests every year from the raw data | Reports to the audit committee, not to the Head of Control and Risk |
+
+If internal audit has no IT auditor, it hires an outside firm.
 
 ## 2. The branch audit
 

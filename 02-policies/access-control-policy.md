@@ -2,7 +2,7 @@
 
 > Fictional bank. Lab simulation.
 
-**Owner:** CISO (fictional) | **Author:** Lanre Oluokun, Technology Risk Officer (lab role) | **Approver:** Board of Directors, every year | **Status:** Draft, not approved | **Version:** 0.2 | **Date:** 2026-12-22
+**Owner:** CISO (fictional) | **Author:** Lanre Oluokun, Technology Risk Officer (lab role) | **Approver:** Board of Directors, every year | **Status:** Draft, not approved | **Version:** 0.3 | **Date:** 2026-12-24
 
 ## Purpose
 
@@ -35,6 +35,8 @@ All staff, contractors and vendors. All bank systems, including those run by ven
 | AC-17 | Every bank computer runs data loss prevention (DLP). It blocks customer data going to unapproved websites, AI tools and email. | 500.14(a)(1) | SC-7, SI-4 |
 | AC-18 | Every transaction posted by staff is called over by 10 a.m. the next business day. | None. Bank internal control | AC-5, AU-6 |
 
+**Law or bank rule?** The law says staff get only the access their job needs. It does not say two people must handle every wire. The two-person rule (AC-01) is the bank's own way to meet it.
+
 ## Daily call-over (AC-18)
 
 Call-over means checking each transaction in the system against its source document. Some US banks call it daily transaction review.
@@ -62,7 +64,7 @@ Call-over finds a problem after it happens. It does not stop it.
 
 - It covers every bank computer, in the office and at home.
 - It looks for account numbers, Social Security numbers, credit reports and customer lists. A name or address counts only when it appears with one of these.
-- It records only the blocked item. A trained security person can open it after Compliance approves. It is deleted after 90 days, or when an open investigation ends.
+- It records only the blocked item. A trained security person can open it after Compliance approves. It is deleted after 90 days, unless Compliance approves longer in writing for an open investigation.
 - The [privacy assessment](../06-privacy/dlp-privacy-assessment.md) explains these limits.
 - It runs in watch-only mode for 30 days. Then it blocks.
 - Staff are told in writing that the bank monitors their computers.

@@ -2,7 +2,7 @@
 
 > Fictional bank. Lab simulation. All facts and scores are invented.
 
-**Owner:** Lanre Oluokun, Technology Risk Officer (lab role) | **Status:** Draft, not approved | **Version:** 0.4 | **Date:** 2026-12-24
+**Owner:** Lanre Oluokun, Technology Risk Officer (lab role) | **Status:** Draft, not approved | **Version:** 0.5 | **Date:** 2026-12-24
 
 ## Summary
 
@@ -75,7 +75,7 @@ Likelihood (1-5) x Impact (1-5). The scales are in the Risk Appetite Statement.
 
 ## What stands out
 
-- **R01 breaks a zero-tolerance rule.** No one can accept it. It must be fixed.
+- **R01 breaks a zero-tolerance rule.** No one can accept it. It must be fixed. After the fix it still scores 5, because two staff could work together, or an admin could turn the block off. That is what is left, not permission to break the rule.
 - **R20 scores the same as R01.** Both let one person act alone: one sends a wire, the other changes the system that sends it. Likelihood is 3, not 4, because it scores how often a bad change causes serious harm, not how often staff break the rule.
 - **R05 depends on R06.** If backups fail, ransomware gets much worse. Fix backups first.
 - **R08 was critical and is now high.** On December 24, its likelihood went from 4 to 3. Patches are often late, but a late patch that leads to a costly attack is rarer, about once in 3 years. See the [dollar estimates](../10-dollar-estimates/dollar-estimates.md). The fix and its date have not changed.
