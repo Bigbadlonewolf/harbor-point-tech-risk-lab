@@ -40,6 +40,7 @@ One employee can create and approve the same wire.
 | [09-recovery-plan](09-recovery-plan) | What the bank does if the core system fails or the main office closes |
 | [10-dollar-estimates](10-dollar-estimates) | What three of the top risks could cost each year |
 | [11-internal-audit](11-internal-audit) | Who checks the bank, the branch audit, and mistakes found in these files |
+| [12-vendor-side-case](12-vendor-side-case) | A separate fictional SaaS firm: the leaver risk, seen from the vendor's side |
 | [FRAMEWORK.md](FRAMEWORK.md) | Frameworks, method and scoring |
 
 ## Not done yet
