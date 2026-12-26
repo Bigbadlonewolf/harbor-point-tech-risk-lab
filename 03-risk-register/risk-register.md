@@ -34,7 +34,7 @@ Likelihood (1-5) x Impact (1-5). The scales are in the Risk Appetite Statement.
 | R07 | Staff are tricked by a phishing email, and an attacker gets in | 20 | **15** High | 8 Medium | Mitigate | CISO | 2027-03-31 |
 | R06 | Backups fail when needed, and data is lost for good | 15 | **15** High | 5 Medium | Mitigate | Head of IT | 2027-02-26 |
 | R08 | A critical patch is missed, and an attacker uses the hole | 20 | **12** High | 8 Medium | Mitigate | Head of IT | 2027-02-26 |
-| R03 | The core processor goes down or is hacked, and customers cannot reach their money | 15 | **12** High | 8 Medium | Mitigate. Acceptance on hold | CISO | 2027-06-20 |
+| R03 | The core processor goes down or is hacked, and customers cannot reach their money | 15 | **12** High | 8 Medium | Mitigate. Acceptance on hold | CISO | 2027-06-11 |
 | R10 | Someone who left still has access, and misuses it | 15 | **12** High | 6 Medium | Mitigate | Head of IT | 2027-02-26 |
 | R11 | Staff keep old access when they change jobs, and hold too much | 15 | **12** High | 6 Medium | Mitigate | Head of IT | 2027-03-31 |
 | R15 | A customer's email is hacked, and the bank sends a wire on a fake request | 15 | **12** High | 6 Medium | Mitigate | COO | 2027-01-29 |
@@ -45,7 +45,7 @@ Likelihood (1-5) x Impact (1-5). The scales are in the Risk Appetite Statement.
 | R19 | A thief takes over a customer's app and sends a wire | 12 | **12** High | 4 Low | Mitigate | COO | 2027-06-30 |
 | R14 | A disaster closes the main office, and the bank cannot recover in time | 10 | **10** High | 6 Medium | Mitigate | COO | 2027-05-31 |
 | R18 | Staff paste customer data into public AI tools, and it leaks | 10 | **10** High | 4 Low | Mitigate | CISO | 2027-04-30 |
-| R17 | An old loan system cannot use MFA for ordinary staff, and a stolen password gets in | 12 | **9** Medium | 3 Low | Accept for 12 months | Head of Lending | 2027-12-20 |
+| R17 | An old loan system cannot use MFA for ordinary staff, and a stolen password gets in | 12 | **9** Medium | 3 Low | Accept once the MFA gateway is live | Head of Lending | 2027-12-20 |
 | R16 | Only one IT person knows a key system, and leaves | 6 | **6** Medium | 4 Low | Mitigate | Head of IT | 2027-06-30 |
 
 ## Why each score, and what we will do
@@ -58,7 +58,7 @@ Likelihood (1-5) x Impact (1-5). The scales are in the Risk Appetite Statement.
 | R05 | Security tools are in place. Restoring from backup is untested | Fix patching and backups. Buy cyber insurance | IR-04, IR-05, VM-05 | 500.16 | PR.IR |
 | R07 | Yearly training only. MFA is not on every system | MFA everywhere. Test staff every quarter | AC-04 | 500.12, 500.14 | PR.AT |
 | R06 | No restore test in the last year | Run a full restore test. Repeat every year | IR-04, IR-05 | 500.16 | RC.RP |
-| R08 | Patches go out monthly. Critical ones often pass 7 days | Patch every 2 weeks. Report late fixes weekly | VM-05, VM-06 | 500.5 | PR.PS |
+| R08 | Patches go out monthly. Critical ones often pass 7 days. Test 04 found 2 of 6 critical findings fixed on time | Patch every 2 weeks. Report late fixes weekly | VM-05, VM-06 | 500.5 | PR.PS |
 | R03 | Our limit is 4 hours. The vendor promises 8. Its last test took 11 | Manual mode in branches. New vendor test by 2027-03-31. Search for another vendor. See RA-02 | VR-03, VR-06, VR-09 | 500.11, 500.16 | GV.SC |
 | R10 | HR tells IT by email, sometimes late. Test 01 found 3 of 8 leavers kept access | HR feed to IT. Daily check | AC-10, UA-01 | 500.7 | PR.AA |
 | R11 | No role matrix. Reviews are late | Build the role matrix. Start the daily check | AC-09, UA-01 to UA-03 | 500.7 | PR.AA |
@@ -80,4 +80,4 @@ Likelihood (1-5) x Impact (1-5). The scales are in the Risk Appetite Statement.
 - **R05 depends on R06.** If backups fail, ransomware gets much worse. Fix backups first.
 - **R08 was critical and is now high.** On December 24, its likelihood went from 4 to 3. Patches are often late, but a late patch that leads to a costly attack is rarer, about once in 3 years. See the [dollar estimates](../10-dollar-estimates/dollar-estimates.md). The fix and its date have not changed.
 - **R09 is the only risk we avoid.** The bank does not certify what is not true.
-- **R17 is the only risk we plan to accept now,** for 12 months (memo RA-01). Accepting the 8-hour recovery in R03 is on hold until the vendor proves it (memo RA-02).
+- **R17 is the only risk we plan to accept,** and only once the MFA gateway is live (target 2027-01-29). What is accepted is the leftover risk with the gateway in place, score 6, until 2027-12-20 (memo RA-01). Until then it stays open at 9. Accepting the 8-hour recovery in R03 is on hold until the vendor proves it (memo RA-02).
