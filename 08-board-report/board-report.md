@@ -2,7 +2,7 @@
 
 > Fictional bank. Lab simulation. All facts and numbers are made up.
 
-**From:** Lanre Oluokun, Technology Risk Officer (lab role) | **For:** January 2027 board meeting | **Status:** Draft, not presented | **Version:** 0.2 | **Date:** 2026-12-24
+**From:** Lanre Oluokun, Technology Risk Officer (lab role) | **For:** January 2027 board meeting | **Status:** Draft, not presented | **Version:** 0.3 | **Date:** 2026-12-26
 
 ## Summary
 
@@ -33,6 +33,7 @@ The bank cannot certify that it met New York's cybersecurity rules in 2026. One 
 | Leavers who kept access after their last day | 0 | 3 of 8 |
 | System changes that broke a rule | 0 | 5 of 8 |
 | NYDFS sections met | 16 | 2 |
+| Critical security findings fixed on time | 95% | 2 of 6 |
 
 ## What it could cost
 
@@ -48,7 +49,10 @@ Rough guesses, not forecasts. See the [dollar estimates](../10-dollar-estimates/
 
 Management is fixing these and does not need a decision today. There are 20 technology risks: 18 high and 2 medium.
 
-- **Late critical patches (high, 12 of 25).** Attackers use known holes to get in. Patching moves to every 2 weeks by February 26, 2027.
+- **Customer data theft (high, 15 of 25).** Some customer data is not encrypted when stored. Encryption and tighter access are due March 31, 2027.
+- **Ransomware (high, 15 of 25).** Security tools are in place, but no one has tested a restore from backup. A full restore test comes first, then cyber insurance, by March 31, 2027.
+- **Phishing (high, 15 of 25).** Training is once a year and MFA is not on every system. MFA everywhere and quarterly phishing tests are due March 31, 2027.
+- **Late critical patches (high, 12 of 25).** Attackers use known holes to get in. Only 2 of 6 critical findings were fixed on time, and one on the wire system was open after 25 days ([test 04](../05-control-tests/test-04-patch-deadlines.md)). Patching moves to every 2 weeks by February 26, 2027.
 - **Unapproved system changes (high, 15 of 25).** Developers lose the right to release their own work by February 26, 2027.
 - **The disaster recovery plan is a draft and has never been tested.** Testing is due May 31, 2027, which is after the April filing. The filing will say so.
 

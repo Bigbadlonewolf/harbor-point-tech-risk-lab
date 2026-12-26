@@ -66,5 +66,8 @@ In a real bank, someone else would do this. The author looked for mistakes acros
 | 4 | The risk register said the recovery plan was not written. It is now a draft | Fixed |
 | 5 | The daily access check starts February 26, but the list of what each job may have is due March 31 | **Open.** Start with leavers only, then add the rest |
 | 6 | Nothing is approved or signed, so no policy counts as in use | **Open.** Board approval is due February 26 |
+| 7 | The risk register gave R03 a due date of June 20, 2027. The board report and RA-02 set the stay-or-move decision for June 11 | Fixed. All three say June 11 |
+| 8 | The board report named only two of the five risks scored 15. Customer data theft, ransomware and phishing were missing | Fixed |
+| 9 | The register said R17 is accepted for 12 months, but RA-01 accepts nothing until the MFA gateway is live | Fixed. Both say the acceptance starts when the gateway passes its test |
 
 All 20 risks have an owner, a decision and a date. All scores multiply correctly.

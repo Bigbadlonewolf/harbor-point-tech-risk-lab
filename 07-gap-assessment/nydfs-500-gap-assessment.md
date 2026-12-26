@@ -30,7 +30,7 @@ Legal confirms which gaps are material before the bank files.
 | 500.2 Security program | Partly met | Tools and a team are in place, but the risk assessment behind them is out of date |
 | 500.3 Policies | **Not met** | 7 policies are written. None is approved. The law lists 15 areas, and at least 5 have no policy at all: data retention, the asset list, training, physical security and customer privacy |
 | 500.4 CISO | Partly met | The bank has a qualified CISO, but the board got no written report in 2026 |
-| 500.5 Vulnerabilities | Partly met | Systems are scanned every month, but there was no penetration test, and critical patches often passed the bank's 7-day limit |
+| 500.5 Vulnerabilities | Partly met | Systems are scanned every month, but there was no penetration test, and critical patches often passed the bank's 7-day limit. Test 04 found 2 of 6 critical findings fixed on time |
 | 500.6 Records | Partly met | Transaction records are kept for 5 years. Login records are deleted after 1 year, and the law says 3 |
 | 500.7 Access | Partly met | 5 of 8 leavers were removed on time. 3 were not, and one account was used after the person left. A supervisor could approve his own wires. Developers could release their own work. [Test 01](../05-control-tests/test-01-leaver-access.md), [Test 02](../05-control-tests/test-02-wire-two-person-rule.md), [Test 03](../05-control-tests/test-03-system-changes.md) |
 | 500.8 Safe software | **Not met** | The bank has no written rules for building its own software safely, or for checking the security of software it buys |

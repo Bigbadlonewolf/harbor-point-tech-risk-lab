@@ -2,11 +2,15 @@
 
 > Fictional bank. Lab simulation.
 
-**Risk:** R17 | **Author:** Lanre Oluokun, Technology Risk Officer (lab role) | **Status:** Draft, not signed | **Version:** 0.1 | **Date:** 2026-12-21 | **Expires:** 2027-12-20
+**Risk:** R17 | **Author:** Lanre Oluokun, Technology Risk Officer (lab role) | **Status:** Draft, not signed | **Version:** 0.2 | **Date:** 2026-12-26 | **Expires:** 2027-12-20
 
 ## The decision we need
 
-Accept this risk until December 20, 2027, on one condition: all access to the loan system goes through a gateway that requires MFA.
+Accept the risk that is left once an MFA gateway is in front of the loan system: score 6, Medium. The acceptance runs from the day a test shows the gateway is live and the direct way in is blocked (target January 29, 2027) until December 20, 2027.
+
+Until that test passes, nothing is accepted. The risk stays open at 9 and is tracked like any other.
+
+**What is accepted:** a thief who gets past the gateway's MFA, or a gateway failure that forces paper forms. **What is not accepted:** any way into the loan system that skips the gateway.
 
 ## The problem
 

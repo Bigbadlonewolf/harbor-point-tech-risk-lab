@@ -6,6 +6,8 @@ Harbor Point is a New York bank with 6 branches, about 180 staff and $1.5B in as
 
 **Short on time? Read the [board report](08-board-report/board-report.md).**
 
+![Heat map of the 20 technology risks today: 18 high, 2 medium, none critical](images/risk-heat-map.png)
+
 ## Findings so far
 
 - **The bank cannot certify NYDFS compliance for 2026.** It met 2 of 16 sections, partly met 7 and did not meet 7. It must file an Acknowledgment of Noncompliance by April 15, 2027. [Gap assessment](07-gap-assessment/nydfs-500-gap-assessment.md)
@@ -13,6 +15,7 @@ Harbor Point is a New York bank with 6 branches, about 180 staff and $1.5B in as
 - **Leavers keep access.** 3 of 8 still had access to core banking after their last day. One account was used after the person left. [Test 01](05-control-tests/test-01-leaver-access.md)
 - **One person can send a wire alone.** A supervisor created and approved 3 wires, all just under the $5,000 confirmation limit. [Test 02](05-control-tests/test-02-wire-two-person-rule.md)
 - **System changes go live without checks.** 5 of 8 broke a rule. One developer changed the wire system with no approval. [Test 03](05-control-tests/test-03-system-changes.md)
+- **Critical patches are late.** Only 2 of 6 critical findings were fixed on time. A flaw on the wire system was still open after 25 days. [Test 04](05-control-tests/test-04-patch-deadlines.md)
 - **The core banking vendor is too slow to recover.** The bank needs 4 hours. The vendor promises 8, and its last test took 11. The risk acceptance is on hold until the vendor passes a new test. [RA-02](04-risk-decisions/ra-02-core-processor-recovery.md)
 
 ## Follow one risk
@@ -33,7 +36,7 @@ One employee can create and approve the same wire.
 | [02-policies](02-policies) | Access control, daily access audit, vendor risk, vulnerability management, incident response, wire fraud monitoring, change management |
 | [03-risk-register](03-risk-register) | 20 risks, as a page and as a CSV |
 | [04-risk-decisions](04-risk-decisions) | Two risk acceptance memos and a vendor review |
-| [05-control-tests](05-control-tests) | Three control tests with their data |
+| [05-control-tests](05-control-tests) | Four control tests with their data |
 | [06-privacy](06-privacy) | Privacy assessment of the software that monitors staff computers |
 | [07-gap-assessment](07-gap-assessment) | NYDFS 500, section by section, with a fix plan |
 | [08-board-report](08-board-report) | One-page report to the board, with three decisions |
