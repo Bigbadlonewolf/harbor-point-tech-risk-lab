@@ -12,7 +12,7 @@ Harbor Point Community Bank is about 40 years old. It serves Brooklyn and Staten
 
 | Item | Amount |
 |---|---|
-| Total assets | $1.5B |
+| Total assets | $1.2B |
 | Loans | $1.1B |
 | Cash, securities and other | $400M |
 | Total liabilities | $1.365B |
@@ -44,7 +44,7 @@ There is no backup site today. This is the plan:
 
 ## Where NYDFS 500 puts this bank
 
-- **Covered in full.** With 180 staff, $85M revenue and $1.5B assets, it is too large for the small-business exemption (500.19(a)).
+- **Covered in full.** With 180 staff, $85M revenue and $1.2B assets, it is too large for the small-business exemption (500.19(a)).
 - **Not Class A.** That needs $20M or more in New York revenue, plus over 2,000 staff or over $1B in revenue.
 
 ## Why this work started

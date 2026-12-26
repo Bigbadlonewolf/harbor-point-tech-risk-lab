@@ -6,7 +6,7 @@
 
 ## The answer
 
-**The control failed.** 5 of 12 findings (42%) broke the [vulnerability management policy](../02-policies/vulnerability-management-policy.md). Two of them are on systems with customer data, which is a zero-tolerance breach. The worst is a critical flaw on the wire system, still open 25 days after the scan found it.
+**The control failed.** 5 of 12 findings (42%) broke the [vulnerability management policy](../02-policies/vulnerability-management-policy.md). Three of them are on systems with customer data, which is a zero-tolerance breach. The worst is a critical flaw on the wire system, still open 25 days after the scan found it.
 
 ## What was tested
 
@@ -25,18 +25,20 @@ Each finding was checked against four rules:
 |---|---|---|---|---|---|---|
 | F-06 | Wire system server | Critical | 2026-12-08 | Still open after 25 days. No exception | 2 and 3 | High. Zero tolerance |
 | F-02 | Online banking web server | Critical (high, raised because it faces the internet) | 2026-11-16 | Fixed after 11 days. No exception | 2 and 3 | High. Zero tolerance |
-| F-08 | Old loan system | Critical (high, raised because EPSS is 15%) | 2026-12-14 | Exception approved 2 days after the deadline. Still open | 3 | High |
+| F-08 | Old loan system | Critical (high, raised because EPSS is 15%) | 2026-12-14 | Exception approved 2 days after the deadline. Still open | 3 | High. Zero tolerance |
 | F-05 | Email gateway | Critical (high, raised because it faces the internet) | 2026-12-07 | Marked fixed, but never re-scanned | 4 | Medium |
 | F-12 | Branch printers | High | 2026-12-22 | Still open after 18 days. No exception | 2 and 3 | Medium |
 
 F-01, F-03, F-04, F-07, F-09, F-10 and F-11 passed. F-04 was fixed after 10 days, but its exception was approved before the deadline, so it passed.
+
+F-08 counts as a zero-tolerance breach. For the 2 days between the deadline and the late exception, a finding on a system with customer data was past its fix date with no exception. A late exception does not undo that.
 
 ## On time, by level
 
 | Level | Passed | Policy target | Average days to fix, closed findings |
 |---|---|---|---|
 | Exploited (KEV) | 3 of 3 | 95% | 4.7 |
-| Critical | 2 of 6 | 95% | 6.2 |
+| Critical | 2 of 6 | 95% | 6.3 |
 | High | 2 of 3 | 95% | 10.0 |
 | **All** | **7 of 12 (58%)** | **95%** | |
 
