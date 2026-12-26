@@ -2,7 +2,7 @@
 
 > Fictional bank. Lab simulation. All data is made up, and the problems in the test data were planted. One person, Lanre Oluokun, played every role. No document has been approved or signed.
 
-Harbor Point is a New York bank with 6 branches, about 180 staff and $1.5B in assets. Its 2026 NYDFS exam found weak access controls and an out-of-date risk assessment. This repo sets the bank's rules, ranks its risks and tests its controls.
+Harbor Point is a New York bank with 6 branches, about 180 staff and $1.2B in assets. Its 2026 NYDFS exam found weak access controls and an out-of-date risk assessment. This repo sets the bank's rules, ranks its risks and tests its controls.
 
 **Short on time? Read the [board report](08-board-report/board-report.md).**
 
