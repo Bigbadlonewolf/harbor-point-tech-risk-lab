@@ -1,8 +1,8 @@
 # Technology Risk Report to the Board
 
-> Fictional bank. Lab simulation. All facts and numbers are made up.
+> Fictional bank and vendor. Lab simulation. All facts and numbers are made up.
 
-**From:** Lanre Oluokun, Technology Risk Officer (lab role) | **For:** January 2027 board meeting | **Status:** Draft, not presented | **Version:** 0.3 | **Date:** 2026-12-26
+**From:** Lanre Oluokun, Technology Risk Officer (lab role) | **For:** January 2027 board meeting | **Status:** Draft, not presented | **Version:** 0.4 | **Date:** 2026-12-29
 
 ## Summary
 
@@ -14,7 +14,7 @@ The bank cannot certify that it met New York's cybersecurity rules in 2026. One 
 
 **2. One employee sent three wires alone.** A supervisor created and approved them. The board has zero tolerance for this. The customers say they asked for all three, and no loss was found. But the system would have let a thief do the same.
 
-**3. The core banking vendor is too slow to recover.** The bank needs its core system back in 4 hours. The vendor promises 8, its last test took 11, and it has refused to change its standard contract. Until it is back, customers can take out only small amounts of cash and cannot send wires. Even that depends on a recovery plan nobody has tested. A few hours does serious harm. A full day could threaten the bank.
+**3. The core banking vendor is too slow to recover.** The bank needs its core system back in 4 hours. Marlwood Core Systems promises 8, its last test took 11, and it has refused to change its standard contract. Until it is back, customers can take out only small amounts of cash and cannot send wires. Even that depends on a recovery plan nobody has tested. A few hours does serious harm. A full day could threaten the bank.
 
 ## Decisions we ask for
 
@@ -50,7 +50,8 @@ Rough guesses, not forecasts. See the [dollar estimates](../10-dollar-estimates/
 Management is fixing these and does not need a decision today. There are 20 technology risks: 18 high and 2 medium.
 
 - **Customer data theft (high, 15 of 25).** Some customer data is not encrypted when stored. Encryption and tighter access are due March 31, 2027.
-- **Ransomware (high, 15 of 25).** Security tools are in place, but no one has tested a restore from backup. A full restore test comes first, then cyber insurance, by March 31, 2027.
+- **Ransomware (high, 15 of 25).** Security tools are in place, but no one has tested a restore from backup. The restore test comes first — it is the risk below — then cyber insurance by March 31, 2027.
+- **Backups fail and data is lost for good (high, 15 of 25).** No restore test has been run in the last year, so nobody knows whether the backups work. A full restore test is due February 26, 2027 and repeats every year. This risk carries the test that the ransomware fix depends on, which is why it is listed in its own right.
 - **Phishing (high, 15 of 25).** Training is once a year and MFA is not on every system. MFA everywhere and quarterly phishing tests are due March 31, 2027.
 - **Late critical patches (high, 12 of 25).** Attackers use known holes to get in. Only 2 of 6 critical findings were fixed on time, and one on the wire system was open after 25 days ([test 04](../05-control-tests/test-04-patch-deadlines.md)). Patching moves to every 2 weeks by February 26, 2027.
 - **Unapproved system changes (high, 15 of 25).** Developers lose the right to release their own work by February 26, 2027.
